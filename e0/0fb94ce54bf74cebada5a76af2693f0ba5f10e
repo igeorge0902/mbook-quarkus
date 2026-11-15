@@ -1,0 +1,37 @@
+pom.xml
+  h_d154d11af00b83 11
+src/main/resources/application.properties
+  s_63a3016d63c3e5::t_3e21926f1832f8 70
+  h_d154d11af00b83 68
+  h_d154d11af00b83 69
+src/main/java/com/jeet/broadcasting/ActiveSessionResolver.java
+  s_63a3016d63c3e5::t_2a0436cc4d7aa0 23
+  s_63a3016d63c3e5::t_364ba999113765 42
+  s_63a3016d63c3e5::t_400224d4e1d8da 26
+  s_63a3016d63c3e5::t_d6d083c8bf26e2 37
+  s_63a3016d63c3e5::t_43ff7039c5a3d3 27-28
+  h_d154d11af00b83 32
+.gitignore
+  h_d154d11af00b83 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e00fb94ce54bf74cebada5a76af2693f0ba5f10e",
+  "prompts": {},
+  "humans": {
+    "h_d154d11af00b83": {
+      "author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    }
+  },
+  "sessions": {
+    "s_63a3016d63c3e5": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1794687583411",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    }
+  }
+}
