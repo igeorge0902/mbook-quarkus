@@ -1,0 +1,69 @@
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventDetails.java
+  s_5955723e04c5e2::t_e818406ef48077 1-16
+src/main/java/com/jeet/rest/requestbean/EventIdsRequest.java
+  s_019272d26ab158::t_13e328514f2e27 6-7
+  s_5955723e04c5e2::t_8ae2d9bdf8e1f5 1-5,8-10
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventLookupResponse.java
+  s_e15c59c9b06764::t_eb62cf4601fc07 4,14,17
+  s_019272d26ab158::t_e9cad9d9ed7cae 5-6,10-13,15-16
+  s_5955723e04c5e2::t_464a70c4b70a49 1-3,7-9,18
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventScreeningDetails.java
+  s_5955723e04c5e2::t_056175af6da3e2 1-5
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventsMarkReadResponse.java
+  s_5955723e04c5e2::t_d35168c2648c59 1-5
+src/main/java/com/jeet/rest/requestbean/NewsEventLookupRequest.java
+  s_5955723e04c5e2::t_3f5f99f14b8640 1-7
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventDetailsResponse.java
+  s_5955723e04c5e2::t_d96ac3875c9e03 1-7
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventSummary.java
+  s_5955723e04c5e2::t_49c1a4f5d70ba6 1-17
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventMovieDetails.java
+  s_5b3ae8bf242d68::t_bb3c0391ad749a 4-5
+  s_5955723e04c5e2::t_dc23a73a24c793 1-3,6-15
+src/main/java/com/jeet/client/MbooksNewsEventsClient.java
+  s_5955723e04c5e2::t_53df5823c0ab1e 1-25
+src/main/java/com/jeet/rest/requestbean/ScreenNewsRequest.java
+  s_019272d26ab158::t_b31ddc3e5c4dc0 1-5
+src/main/java/com/jeet/rest/responserecord/newsevents/NewsEventSummariesResponse.java
+  s_5955723e04c5e2::t_f5a7f8128ac046 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d636bfacbfd9bc29e5c2919feaa0c9a7925f6292",
+  "prompts": {},
+  "sessions": {
+    "s_019272d26ab158": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "67f78468-5d76-4a4f-ba47-979dcf6f64b6",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_5955723e04c5e2": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "5179e558-815f-40ec-af8c-cf2c436022f6",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_5b3ae8bf242d68": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "657d32ba-cdf9-4727-9c43-2985a4cede78",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_e15c59c9b06764": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "60e87b58-f784-414a-9e8c-5780dba6ccdd",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    }
+  }
+}
