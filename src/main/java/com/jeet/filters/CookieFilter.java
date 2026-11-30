@@ -29,7 +29,8 @@ public class CookieFilter implements ContainerRequestFilter {
 
         String path = requestContext.getUriInfo().getPath();
         if (path != null && (path.matches("^/?user/[^/]+/[^/]+$") || path.matches("^/?device/[^/]+$")
-                || path.matches("^/?(rest/)?news-settings/screen$"))) {
+                || path.matches("^/?(rest/)?news-settings/screen$")
+                || path.matches("^/?(rest/)?news-events(/(summary|details|mark-read))?$"))) {
 
             cookies = requestContext.getCookies();
             if (!cookies.isEmpty()) {

@@ -18,7 +18,8 @@ public class CiphertextFilter implements ContainerRequestFilter {
 
         if (path != null
                 && (path.matches("^/?user/[^/]+/[^/]+$") || path.matches("^/?device/[^/]+$")
-                || path.matches("^/?(rest/)?news-settings/screen$"))) {
+                || path.matches("^/?(rest/)?news-settings/screen$")
+                || path.matches("^/?(rest/)?news-events(/(summary|details|mark-read))?$"))) {
 
             String headerToken = requestContext.getHeaderString("Ciphertext");
             String token2 = requestContext.getHeaderString("token2");

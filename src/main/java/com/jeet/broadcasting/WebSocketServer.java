@@ -24,7 +24,7 @@ public class WebSocketServer {
     public void onOpen(Session session) throws IOException {
         String deviceId = session.getRequestParameterMap()
                 .getOrDefault("deviceId", List.of()).stream().findFirst().orElse("");
-        if (deviceId == null || deviceId.isBlank()) {
+        if (deviceId.isBlank()) {
             session.close(new CloseReason(CloseReason.CloseCodes.VIOLATED_POLICY, "deviceId required"));
             return;
         }

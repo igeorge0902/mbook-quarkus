@@ -1,6 +1,5 @@
 package com.jeet.broadcasting;
 
-import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.enterprise.context.ApplicationScoped;
@@ -31,7 +30,10 @@ public class ActiveSessionResolver {
 
     private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(2)).build();
 
-    /** Fresh device-to-distinct-user snapshot; any malformed response fails closed. */
+    /**
+     * Fresh device-to-distinct-user snapshot. An unreachable endpoint, non-200 status or unparsable
+     * JSON fails closed; rows without a nonblank deviceId and user are skipped.
+     */
     public Map<String, Set<String>> deviceUsers() {
         try {
             HttpRequest request = HttpRequest.newBuilder(URI.create(url + path)).timeout(Duration.ofSeconds(2)).GET().build();
@@ -39,24 +41,14 @@ public class ActiveSessionResolver {
             if (response.statusCode() != 200) {
                 throw new IllegalStateException("Active sessions HTTP " + response.statusCode());
             }
-            JsonNode root = mapper.readerFor(JsonNode.class).with(DeserializationFeature.FAIL_ON_TRAILING_TOKENS).readValue(response.body());
-            if (root == null || !root.isArray()) {
-                throw new IllegalStateException("Active sessions must be a JSON array");
-            }
+            JsonNode root = mapper.readTree(response.body());
             Map<String, Set<String>> result = new HashMap<>();
             for (JsonNode row : root) {
-                if (!row.isObject()) {
-                    throw new IllegalStateException("Active session must be a JSON object");
+                String device = row.path("deviceId").asText("");
+                String user = row.path("user").asText("");
+                if (!device.isBlank() && !user.isBlank()) {
+                    result.computeIfAbsent(device, ignored -> new HashSet<>()).add(user);
                 }
-                JsonNode device = row.get("deviceId");
-                JsonNode user = row.get("user");
-                if ((device != null && !device.isTextual()) || (user != null && !user.isTextual())) {
-                    throw new IllegalStateException("Active session identity must be textual");
-                }
-                if (device == null || user == null || device.textValue().isBlank() || user.textValue().isBlank()) {
-                    continue;
-                }
-                result.computeIfAbsent(device.textValue(), ignored -> new HashSet<>()).add(user.textValue());
             }
             return result;
         } catch (InterruptedException e) {

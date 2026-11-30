@@ -124,7 +124,7 @@ public class KafkaMoviesListener {
         payload.put("venue", event.venue);
         payload.put("screeningId", event.screeningId);
         payload.put("screeningDatesId", event.screeningDatesId);
-        payload.put("eventType", event.eventType == null ? "created" : event.eventType);
+        payload.put("eventType", event.eventType);
         payload.put("category", "screening");
         String message = payload.toString();
         for (String deviceId : WebSocketServer.registeredDevices()) {

@@ -4,6 +4,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 import java.io.Serializable;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "events")
@@ -18,10 +19,15 @@ public class AddMovie implements Serializable {
 	public String venue;
 	public String screeningId;
 	public String screeningDatesId;
-	// Java serialization carries this field; persistence and legacy /news JSON do not.
-	@Transient
+	// Persisted, but kept out of the legacy /news JSON. The only event discriminator:
+	// created, updated or deleted.
 	@JsonIgnore
+	@Column(name = "eventType", nullable = false)
 	public String eventType;
+	// UTC time the producer created the event (not the screening date); kept out of legacy JSON.
+	@JsonIgnore
+	@Column(name = "createdAt", nullable = false, updatable = false)
+	public LocalDateTime createdAt;
 
 	public int getId() {
 		return id;

@@ -22,6 +22,10 @@ public class NewsSettings implements Serializable {
         return newsScreening;
     }
 
+    public Logins getUser() {
+        return user;
+    }
+
     public void setUser(Logins user) {
         this.user = user;
     }
