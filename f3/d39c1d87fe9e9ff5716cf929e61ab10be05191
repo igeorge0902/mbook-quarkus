@@ -1,0 +1,103 @@
+src/main/resources/application.properties
+  h_d154d11af00b83 104-106
+  s_5955723e04c5e2::t_5db140137b5888 102-103
+src/main/java/com/jeet/service/NewsService.java
+  s_5b3ae8bf242d68::t_c04d59d7dec0d8 72-74
+  s_5955723e04c5e2::t_8ce195ddb5734a 5,7-13,17,20,27-30,37-39,41,44-45,49,51-57,62-71,77-78
+  s_e15c59c9b06764::t_eb62cf4601fc07 40,42-43,46-48,50,58-61,75-76,79-80
+pom.xml
+  s_5955723e04c5e2::t_704f662589d3da 41-49
+src/main/java/com/jeet/rest/NewsSettingsController.java
+  s_6af40171ce079a::t_aa1c8a62e11bff 5,17-19,26-27,29,55-65
+  s_019272d26ab158::t_ede5499bff6ce7 3,39,43-44,48
+  h_d154d11af00b83 32,35
+src/main/java/com/jeet/db/DAO.java
+  s_5955723e04c5e2::t_9075a0c1487125 11,20-22,24,29-34,129-133,135-148,161,167-236,238-244
+  s_019272d26ab158::t_d1c34451fcae33 237
+  s_5955723e04c5e2::t_e051a1dd132675 245
+src/main/java/com/jeet/service/NewsSettingsService.java
+  s_6af40171ce079a::t_00a22be8f50ce1 18-20
+  s_019272d26ab158::t_7873b183f733fa 14-15
+src/main/java/com/jeet/broadcasting/WebSocketServer.java
+  s_019272d26ab158::t_d4d3eac8b97884 27
+src/main/java/com/jeet/rest/NewsController.java
+  s_019272d26ab158::t_074b30c70ccf60 4,62-64,71-72,76,92-93,96,103-104,106
+  s_5955723e04c5e2::t_33f90eaf2641a4 5,13-14,16-17,21,54-61,65-70,73,86-91,94-95,97-102,121-126
+  s_e15c59c9b06764::t_3417f3f7326cc9 7-9,24,27,32,37-39,75,77-85,105,107-108,111-120
+  s_4eff3ee93e1c60::t_d8ca4938e36038 74
+  s_4eff3ee93e1c60::t_d01037575f60b2 109-110
+src/main/java/com/jeet/broadcasting/eventModel/AddMovie.java
+  s_5955723e04c5e2::t_23769f3361b3b5 7,22-23,25,27-30
+src/main/java/com/jeet/broadcasting/eventModel/NewsSettings.java
+  s_5955723e04c5e2::t_0cd85d9130c2c7 25-28
+src/main/java/com/jeet/broadcasting/ActiveSessionResolver.java
+  s_019272d26ab158::t_4423a5b34d4fdb 44,47-50
+  s_019272d26ab158::t_5366f9a7697566 33-36
+src/main/java/com/jeet/filters/CiphertextFilter.java
+  s_5955723e04c5e2::t_e1822063f2ba73 21-22
+src/main/java/com/jeet/filters/CookieFilter.java
+  s_5955723e04c5e2::t_a8a587241e886b 32-33
+src/main/java/com/jeet/broadcasting/KafkaMoviesListener.java
+  s_019272d26ab158::t_77d0548f890b3f 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f3d39c1d87fe9e9ff5716cf929e61ab10be05191",
+  "prompts": {},
+  "humans": {
+    "h_d154d11af00b83": {
+      "author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    }
+  },
+  "sessions": {
+    "s_019272d26ab158": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "67f78468-5d76-4a4f-ba47-979dcf6f64b6",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_4eff3ee93e1c60": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c1b0cf3f-e2b3-4710-81cd-f4e2ecaaa101",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_5955723e04c5e2": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "5179e558-815f-40ec-af8c-cf2c436022f6",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_5b3ae8bf242d68": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "657d32ba-cdf9-4727-9c43-2985a4cede78",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_6af40171ce079a": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "8a574cd7-ff9c-4bcf-bccb-967df2f75399",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    },
+    "s_e15c59c9b06764": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "60e87b58-f784-414a-9e8c-5780dba6ccdd",
+        "model": "unknown"
+      },
+      "human_author": "GASPAR, GYORGY <gyorgy.gaspar@lhsystems.com>"
+    }
+  }
+}
