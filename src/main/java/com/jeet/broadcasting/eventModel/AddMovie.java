@@ -22,7 +22,7 @@ public class AddMovie implements Serializable {
 	// Persisted, but kept out of the legacy /news JSON. The only event discriminator:
 	// created, updated or deleted.
 	@JsonIgnore
-	@Column(name = "eventType", nullable = false)
+	@Column(name = "eventType", nullable = false, length = 16)
 	public String eventType;
 	// UTC time the producer created the event (not the screening date); kept out of legacy JSON.
 	@JsonIgnore

@@ -6,11 +6,12 @@ import jakarta.persistence.*;
 @Table(name="logins")
 public class Logins {
 	@Id
-	@GeneratedValue(strategy= GenerationType.AUTO)
+	@GeneratedValue(strategy= GenerationType.IDENTITY)
     protected int id;
     protected String user;
     protected String uuid;
     protected String email;
+    @Column(length = 1024)
     protected String profilePicture;
 
 

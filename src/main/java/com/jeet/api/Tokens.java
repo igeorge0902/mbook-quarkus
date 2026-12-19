@@ -3,10 +3,10 @@ package com.jeet.api;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name="Tokens")
+@Table(name="tokens")
 public class Tokens {
 	@Id
-	@GeneratedValue(strategy= GenerationType.AUTO)
+	@GeneratedValue(strategy= GenerationType.IDENTITY)
     protected int id;
     protected String deviceId;
     protected String token1;
